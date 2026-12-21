@@ -2,7 +2,7 @@
 
 An interactive data story about AI "synthetic respondents" in market research. I ran a simple concept test: 100 AI personas, answered by three different language models, were shown a hypothetical bag of kettle chips and asked how likely they'd be to buy it. The answers looked realistic and consistent in a topline analysis, but small changes (which model answered, a sentence or two of the prompt) moved the results a lot.
 
-**Read the interactive:** https://ambilixer.github.io/synthetic-respondents/ (or open `index.html` locally).
+**Read the interactive:** https://wiltshire-andy.github.io/synthetic-respondents/ (or open `index.html` locally).
 
 Experiments, code and visuals built with AI assistance (Claude, made by Anthropic), which is also one of the models tested. Design, analysis and opinions are mine.
 
